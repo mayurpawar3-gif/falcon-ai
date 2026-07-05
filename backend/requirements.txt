@@ -1,0 +1,39 @@
+# ==========================
+# Falcon Core Dependencies
+# ==========================
+
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+alembic
+psycopg[binary]
+asyncpg
+
+# Cache
+redis
+
+# WebSocket
+websockets
+
+# Environment
+python-dotenv
+pydantic-settings
+
+# Scheduler
+apscheduler
+
+# Data Analysis
+pandas
+numpy
+
+# HTTP Client
+httpx
+
+# Validation
+pydantic
+
+# Logging
+loguru
